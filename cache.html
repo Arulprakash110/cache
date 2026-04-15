@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Supermarket Cache</title>
+  <link rel="stylesheet" href="style1.css">
+</head>
+<body>
+
+  <center><h2>Supermarket Product Manager</h2>
+
+  <p class="form">
+    <input type="text" id="productId" placeholder="Product ID">
+    <input type="text" id="productName" placeholder="Product Name">
+    <input type="number" id="stock" placeholder="Stock">
+    <input type="number" id="price" placeholder="Price">
+
+    <button onclick="addProduct()">Add Product</button>
+    <button onclick="updateProduct()">Update Product</button>
+  </p></center>
+
+  <h3>Product List</h3>
+  <table>
+    <thead>
+      <tr>
+        <th>ID</th>
+        <th>Name</th>
+        <th>Stock</th>
+        <th>Price</th>
+        <th>Actions</th>
+      </tr>
+    </thead>
+    <tbody id="productTable"></tbody>
+  </table>
+
+  <script src="script.js"></script>
+</body>
+</html>
